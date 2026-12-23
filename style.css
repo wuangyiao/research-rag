@@ -1,1 +1,33 @@
-:root{font-family:system-ui,sans-serif;background:#f0f4f3;color:#16342f;font-size:16px}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0}main{max-width:900px;margin:auto;padding:22px}header{margin:16px 0 24px}h1{font-size:clamp(30px,5vw,45px);letter-spacing:-1px;margin:6px 0}h1 span{font-weight:500;font-size:.65em}h2{font-size:21px;margin:0 0 14px}p{line-height:1.6}header p,.muted,footer,small{color:#516d65}.eyebrow{font-size:13px;font-weight:700;letter-spacing:2px;color:#237457}section{background:white;border:1px solid #d5e3dd;border-radius:14px;padding:21px;margin:15px 0}label{display:block;margin-top:12px;font-weight:600}input:not([type=checkbox]),textarea{display:block;margin-top:5px;width:100%;padding:12px;border:1px solid #a9bdb4;border-radius:8px;font:inherit;color:#16342f}textarea{min-height:80px}button{margin:12px 8px 0 0;font:inherit;font-weight:650;border:0;border-radius:9px;padding:12px 18px;background:#176447;color:white;cursor:pointer}button:disabled{opacity:.45;cursor:not-allowed}.plain{color:#176447;background:#e5efe9}.check{display:flex;align-items:flex-start;gap:10px;font-weight:500}.check input{width:18px;height:18px;margin-top:4px}#message{white-space:pre-wrap;color:#185943;font-weight:550}.error{color:#a13b35!important}.hit{border-top:1px solid #dce9e3;margin:12px 0;padding:12px 0}.hit p{white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px;background:#f4f8f6;padding:12px;border-radius:8px}.badge{font-size:13px;color:#176447;background:#e7f0eb;padding:4px 8px;border-radius:6px}.badge.lock{color:#8b422e;background:#f9eee8}footer{font-size:14px;margin:24px 0}#packet{font-size:14px}
+:root{font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;background:#eef3f1;color:#16342f;font-size:16px}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0}
+main{max-width:960px;margin:auto;padding:22px}
+header{margin:16px 0 24px}h1{font-size:clamp(30px,5vw,45px);letter-spacing:-1px;margin:6px 0}
+h1 span{font-weight:500;font-size:.65em}h2{font-size:21px;margin:0 0 14px}p{line-height:1.6}
+header p,.muted,footer,small{color:#516d65}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:2px;color:#237457}
+section{background:#fff;border:1px solid #d5e3dd;border-radius:14px;padding:21px;margin:15px 0}
+label{display:block;margin-top:12px;font-weight:600}
+input:not([type=checkbox]),textarea{display:block;margin-top:5px;width:100%;padding:12px;border:1px solid #a9bdb4;border-radius:8px;font:inherit;color:#16342f}
+textarea{min-height:80px}
+button{margin:12px 8px 0 0;font:inherit;font-weight:650;border:0;border-radius:9px;padding:12px 18px;background:#176447;color:#fff;cursor:pointer}
+button:disabled{opacity:.45;cursor:not-allowed}.plain{color:#176447;background:#e5efe9}
+.check{display:flex;align-items:flex-start;gap:10px;font-weight:500}
+.check input{width:18px;height:18px;margin-top:4px}
+#message{white-space:pre-wrap;color:#185943;font-weight:550}.error{color:#a13b35!important}
+.hit{border:1px solid #dce9e3;border-radius:12px;margin:14px 0;padding:16px 18px;background:#fbfdfc}
+.hit-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px}
+.hit-head strong{font-size:17px;line-height:1.45}
+.pid{font-weight:800;color:#fff;background:#237457;border-radius:6px;padding:2px 8px;font-size:13px;white-space:nowrap}
+.kind{font-size:13px;font-weight:700;color:#8a5a12;background:#fdf0d8;border-radius:6px;padding:2px 8px;white-space:nowrap}
+.doi{font-size:13px;color:#516d65;margin-top:4px;word-break:break-all}
+.hit-body{margin-top:10px;font-size:15px;line-height:1.75}
+.kv{display:flex;gap:10px;padding:3px 0;border-bottom:1px dashed #e3ede8}
+.kv:last-child{border-bottom:0}
+.kv b{flex:0 0 92px;color:#237457;font-weight:700}
+.kv span{flex:1;overflow-wrap:anywhere}
+.rowline{padding:4px 0;border-bottom:1px dashed #e3ede8;overflow-wrap:anywhere}
+.rowline:last-child{border-bottom:0}
+.badge{display:inline-block;margin-top:10px;font-size:13px;color:#176447;background:#e7f0eb;padding:4px 8px;border-radius:6px}
+.badge.lock{color:#8b422e;background:#f9eee8}
+footer{font-size:14px;margin:24px 0}#packet{font-size:14px}
+@media(max-width:640px){.kv{flex-direction:column;gap:0}.kv b{flex:none}main{padding:14px}section{padding:16px}}
