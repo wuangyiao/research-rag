@@ -1,3 +1,2 @@
-// Replace only these two values from your Supabase project's Connect / API Keys page.
-// The publishable key is intended for public frontend use with RLS. Never put a secret/service_role key here.
-window.RAG_CONFIG={url:"",publishableKey:""};
+// Public client config. Access is enforced by Supabase RLS; never include secret/service_role keys.
+window.RAG_CONFIG={"url":"https://iniezudnukvioqcyluan.supabase.co","publishableKey":"sb_publishable_rctld517LRbmhY2y5ZBjEg_E0sAbtkS"};
