@@ -1,0 +1,14 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://*.supabase.co; base-uri 'none'; form-action 'none'">
+<title>研读 · 课题组文献库</title><link rel="stylesheet" href="style.css"><script src="config.js" defer></script><script src="app.js" defer></script>
+</head><body><main>
+<header><div class="eyebrow">RESEARCH LIBRARY · PRIVATE</div><h1>研读 <span>课题组文献库</span></h1><p>统一维护文献，按页检索证据，用你自己的 AI 回答。</p><div id="account" hidden><span id="who"></span> <button id="logout" class="plain">退出登录</button></div></header>
+<section id="login"><h2>成员登录</h2><p>没有公开注册入口。请联系课题组管理员添加账号。</p><form id="loginForm"><label>邮箱<input id="email" type="email" required autocomplete="username"></label><label>密码<input id="password" type="password" required autocomplete="current-password"></label><button type="submit">登录</button><button type="button" id="demo" class="plain">查看无真实文献的演示</button></form><small>只有云端项目中得到授权的成员才能读库。演示数据均为虚构。</small></section>
+<div id="message" role="status" aria-live="polite"></div>
+<div id="library" hidden><section><h2>检索证据</h2><label>你的问题<textarea id="question" placeholder="例如：硅烷改性如何影响环氧复合材料断裂韧性？"></textarea></label><label>检索关键词（中英文、用空格分隔）<input id="keywords" placeholder="epoxy fracture interface 界面"></label><button id="search">检索</button><p class="muted">基础关键词匹配；英文论文建议加英文关键词。语义检索和 MCP 为后续版本。</p></section>
+<section><h2>检索结果 <span id="count"></span></h2><div id="results"></div></section>
+<section><h2>用任意 AI 继续问答</h2><p>仅标为允许外部 AI 处理的片段可由此功能复制。请确认你有权将证据发送给所选第三方 AI。</p><label class="check"><input id="confirm" type="checkbox">我确认选中的片段可外发，且所选 AI 符合课题组规则。</label><button id="copy" disabled>生成并复制证据包</button><textarea id="packet" hidden readonly rows="10" aria-label="证据包"></textarea><p class="muted">复制后在你自己的 AI 对话中粘贴即可；本网站不调用 AI，也不需要共享 API key。</p></section></div>
+<footer>私有文献库 · 检索与转交证据分离。仅共享有权限的资料；禁止外发的内容不会通过内置证据包功能导出。</footer>
+</main></body></html>
